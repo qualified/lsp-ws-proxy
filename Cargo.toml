@@ -28,6 +28,7 @@ warp = { git = "https://github.com/kazk/warp", branch = "permessage-deflate", de
 tracing = "0.1.26"
 tracing-subscriber = "0.2.18"
 thiserror = "1.0.26"
+regex = { version = "1.12.1", features = ["unicode-case"] }
 
 [dev-dependencies]
 
